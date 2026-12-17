@@ -98,31 +98,31 @@ runs:
 
     - name: "💯 Normalize arguments"
       id: normalize-arguments
-      uses: laerdal/github_actions/normalize-arguments@main
+      uses: $/normalize-arguments
       with:
         arguments: ${{ inputs.arguments }}
 
     - name: "📁 Normalize output"
       id: normalize-output
-      uses: laerdal/github_actions/normalize-path@main
+      uses: $/normalize-path
       with:
         path: ${{ inputs.output }}
 
     - name: "📁 Normalize artifacts-path"
       id: normalize-artifacts-path
-      uses: laerdal/github_actions/normalize-path@main
+      uses: $/normalize-path
       with:
         path: ${{ inputs.artifacts-path }}
 
     - name: "📁 Normalize working-directory"
       id: normalize-working-directory
-      uses: laerdal/github_actions/normalize-path@main
+      uses: $/normalize-path
       with:
         path: ${{ inputs.working-directory }}
 
     - name: "📁 Normalize path"
       id: normalize-path
-      uses: laerdal/github_actions/normalize-path@main
+      uses: $/normalize-path
       with:
         path: ${{ inputs.path }}
 

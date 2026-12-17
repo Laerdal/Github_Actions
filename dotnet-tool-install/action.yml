@@ -126,31 +126,31 @@ runs:
 
     - name: "💯 Normalize arguments"
       id: normalize-arguments
-      uses: laerdal/github_actions/normalize-arguments@main
+      uses: $/normalize-arguments
       with:
         arguments: ${{ inputs.arguments }}
 
     - name: "📁 Normalize working-directory"
       id: normalize-working-directory
-      uses: laerdal/github_actions/normalize-path@main
+      uses: $/normalize-path
       with:
         path: ${{ inputs.working-directory }}
 
     - name: "📁 Normalize tool-path"
       id: normalize-tool-path
-      uses: laerdal/github_actions/normalize-path@main
+      uses: $/normalize-path
       with:
         path: ${{ inputs.tool-path }}
 
     - name: "📁 Normalize configfile"
       id: normalize-configfile
-      uses: laerdal/github_actions/normalize-path@main
+      uses: $/normalize-path
       with:
         path: ${{ inputs.configfile }}
 
     - name: "📁 Normalize tool-manifest"
       id: normalize-tool-manifest
-      uses: laerdal/github_actions/normalize-path@main
+      uses: $/normalize-path
       with:
         path: ${{ inputs.tool-manifest }}
 
@@ -366,7 +366,7 @@ runs:
 
     - name: "🔧 Install .NET tool"
       id: run-dotnet
-      uses: "laerdal/github_actions/dotnet@main"
+      uses: "$/dotnet"
       with:
         command: "tool"
         working-directory: ${{ steps.normalize-working-directory.outputs.normalized }}

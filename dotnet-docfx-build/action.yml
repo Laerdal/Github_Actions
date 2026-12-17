@@ -144,37 +144,37 @@ runs:
 
     - name: "📁 Normalize config"
       id: normalize-config
-      uses: laerdal/github_actions/normalize-path@main
+      uses: $/normalize-path
       with:
         path: ${{ inputs.config }}
 
     - name: "📁 Normalize output"
       id: normalize-output
-      uses: laerdal/github_actions/normalize-path@main
+      uses: $/normalize-path
       with:
         path: ${{ inputs.output }}
 
     - name: "📁 Normalize logFile"
       id: normalize-logfile
-      uses: laerdal/github_actions/normalize-path@main
+      uses: $/normalize-path
       with:
         path: ${{ inputs.logFile }}
 
     - name: "📁 Normalize debugOutput"
       id: normalize-debugoutput
-      uses: laerdal/github_actions/normalize-path@main
+      uses: $/normalize-path
       with:
         path: ${{ inputs.debugOutput }}
 
     - name: "📁 Normalize rawModelOutputFolder"
       id: normalize-rawmodeloutputfolder
-      uses: laerdal/github_actions/normalize-path@main
+      uses: $/normalize-path
       with:
         path: ${{ inputs.rawModelOutputFolder }}
 
     - name: "📁 Normalize viewModelOutputFolder"
       id: normalize-viewmodeloutputfolder
-      uses: laerdal/github_actions/normalize-path@main
+      uses: $/normalize-path
       with:
         path: ${{ inputs.viewModelOutputFolder }}
     # ================== ✅ ==================
@@ -442,7 +442,7 @@ runs:
     # ================== 🚀 ==================
 
     - name: "📦 Install DocFX tool"
-      uses: "laerdal/github_actions/dotnet-tool-install@main"
+      uses: "$/dotnet-tool-install"
       with:
         tool-name: "docfx"
         global: ${{ inputs.global }}
@@ -451,7 +451,7 @@ runs:
 
     - name: "📚 Generate documentation with DocFX"
       id: run-dotnet
-      uses: "laerdal/github_actions/dotnet@main"
+      uses: "$/dotnet"
       with:
         command: "tool"
         working-directory: ${{ inputs.working-directory }}

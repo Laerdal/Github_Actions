@@ -128,13 +128,13 @@ runs:
 
     - name: "📁 Normalize notes-file path"
       id: normalize-notes-file
-      uses: laerdal/github_actions/normalize-path@main
+      uses: $/normalize-path
       with:
         path: ${{ inputs.notes-file }}
 
     - name: "📁 Normalize assets paths"
       id: normalize-assets
-      uses: laerdal/github_actions/normalize-arguments@main
+      uses: $/normalize-arguments
       with:
         arguments: ${{ inputs.assets }}
 

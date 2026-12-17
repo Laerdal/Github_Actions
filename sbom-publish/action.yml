@@ -119,7 +119,7 @@ runs:
 
     - name: "📁 Normalize sbom-file-path"
       id: normalize-sbom-file
-      uses: laerdal/github_actions/normalize-path@main
+      uses: $/normalize-path
       with:
         path: ${{ inputs.sbom-file-path }}
 

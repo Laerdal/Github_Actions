@@ -202,25 +202,25 @@ runs:
 
     - name: "📁 Normalize path"
       id: normalize-path
-      uses: laerdal/github_actions/normalize-path@main
+      uses: $/normalize-path
       with:
         path: ${{ inputs.path }}
 
     - name: "📁 Normalize filename"
       id: normalize-filename
-      uses: laerdal/github_actions/normalize-path@main
+      uses: $/normalize-path
       with:
         path: ${{ inputs.filename }}
 
     - name: "📁 Normalize output-base-intermediate-path"
       id: normalize-base-intermediate-output-path
-      uses: laerdal/github_actions/normalize-path@main
+      uses: $/normalize-path
       with:
         path: ${{ inputs.base-intermediate-output-path }}
 
     - name: "📁 Normalize import-metadata-path"
       id: normalize-import-metadata-path
-      uses: laerdal/github_actions/normalize-path@main
+      uses: $/normalize-path
       with:
         path: ${{ inputs.import-metadata-path }}
 
@@ -535,7 +535,7 @@ runs:
 
     - name: "📦 Install CycloneDX .NET Global Tool"
       id: install-tool
-      uses: "laerdal/github_actions/dotnet-tool-install@main"
+      uses: "$/dotnet-tool-install"
       with:
         tool-name: "CycloneDX"
         global: ${{ inputs.global }}
@@ -544,7 +544,7 @@ runs:
 
     - name: "🚀 Execute CycloneDX"
       id: run-dotnet
-      uses: "laerdal/github_actions/dotnet@main"
+      uses: "$/dotnet"
       with:
         command: "tool"
         arguments: ${{ steps.build-args.outputs.arguments }}

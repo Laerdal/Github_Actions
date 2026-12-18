@@ -106,7 +106,7 @@ runs:
 
     - name: "📁 Normalize output-file path"
       id: normalize-output-file
-      uses: laerdal/github_actions/normalize-path@main
+      uses: $/normalize-path
       with:
         path: ${{ inputs.output-file }}
 

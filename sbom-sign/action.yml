@@ -87,19 +87,19 @@ runs:
 
     - name: "📁 Normalize sbom-file-path"
       id: normalize-sbom-file
-      uses: laerdal/github_actions/normalize-path@main
+      uses: $/normalize-path
       with:
         path: ${{ inputs.sbom-file-path }}
 
     - name: "📁 Normalize output-path"
       id: normalize-output-path
-      uses: laerdal/github_actions/normalize-path@main
+      uses: $/normalize-path
       with:
         path: ${{ inputs.output-path }}
 
     - name: "📁 Normalize signing-key-file-path"
       id: normalize-signing-key-path
-      uses: laerdal/github_actions/normalize-path@main
+      uses: $/normalize-path
       with:
         path: ${{ inputs.signing-key-file-path }}
 

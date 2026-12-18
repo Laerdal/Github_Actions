@@ -91,7 +91,7 @@ runs:
 
     - name: "📁 Normalize configfile path"
       id: normalize-configfile
-      uses: laerdal/github_actions/normalize-path@main
+      uses: $/normalize-path
       with:
         path: ${{ inputs.configfile }}
 
@@ -295,7 +295,7 @@ runs:
 
     - name: "🔄 Execute NuGet source setup"
       id: run-dotnet
-      uses: "laerdal/github_actions/dotnet@main"
+      uses: "$/dotnet"
       with:
         command: "nuget"
         arguments: ${{ steps.build-args.outputs.arguments }}

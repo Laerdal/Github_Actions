@@ -117,13 +117,13 @@ runs:
 
     - name: "📁 Normalize certificate-path"
       id: normalize-certificate-path
-      uses: laerdal/github_actions/normalize-path@main
+      uses: $/normalize-path
       with:
         path: ${{ inputs.certificate-path }}
 
     - name: "📁 Normalize provisioning-profile-path"
       id: normalize-provisioning-profile-path
-      uses: laerdal/github_actions/normalize-path@main
+      uses: $/normalize-path
       with:
         path: ${{ inputs.provisioning-profile-path }}
 

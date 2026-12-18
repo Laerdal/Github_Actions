@@ -24,7 +24,7 @@ runs:
 
     - name: "📁 Normalize path"
       id: normalize-path
-      uses: laerdal/github_actions/normalize-path@main
+      uses: $/normalize-path
       with:
         path: ${{ inputs.path }}
 

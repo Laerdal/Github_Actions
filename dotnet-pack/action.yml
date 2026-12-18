@@ -118,25 +118,25 @@ runs:
 
     - name: "💯 Normalize arguments"
       id: normalize-arguments
-      uses: laerdal/github_actions/normalize-arguments@main
+      uses: $/normalize-arguments
       with:
         arguments: ${{ inputs.arguments }}
 
     - name: "📁 Normalize path"
       id: normalize-path
-      uses: laerdal/github_actions/normalize-path@main
+      uses: $/normalize-path
       with:
         path: ${{ inputs.path }}
 
     - name: "📁 Normalize output"
       id: normalize-output
-      uses: laerdal/github_actions/normalize-path@main
+      uses: $/normalize-path
       with:
         path: ${{ inputs.output }}
 
     - name: "📁 Normalize artifacts-path"
       id: normalize-artifacts
-      uses: laerdal/github_actions/normalize-path@main
+      uses: $/normalize-path
       with:
         path: ${{ inputs.artifacts-path }}
 
@@ -273,7 +273,7 @@ runs:
 
     - name: "📦 Run .NET pack"
       id: run-dotnet
-      uses: "laerdal/github_actions/dotnet@main"
+      uses: "$/dotnet"
       with:
         command: "pack"
         path: ${{ steps.normalize-path.outputs.normalized }}

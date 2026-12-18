@@ -96,13 +96,13 @@ runs:
 
     - name: "📁 Normalize config path"
       id: normalize-config
-      uses: laerdal/github_actions/normalize-path@main
+      uses: $/normalize-path
       with:
         path: ${{ inputs.config }}
 
     - name: "📁 Normalize output path"
       id: normalize-output
-      uses: laerdal/github_actions/normalize-path@main
+      uses: $/normalize-path
       with:
         path: ${{ inputs.output }}
 
@@ -233,7 +233,7 @@ runs:
     # ================== 🚀 ==================
 
     - name: "📦 Install DocFX tool"
-      uses: "laerdal/github_actions/dotnet-tool-install@main"
+      uses: "$/dotnet-tool-install"
       with:
         tool-name: "docfx"
         global: ${{ inputs.global }}
@@ -242,7 +242,7 @@ runs:
 
     - name: "📄 Generate PDF with DocFX"
       id: run-dotnet
-      uses: "laerdal/github_actions/dotnet@main"
+      uses: "$/dotnet"
       with:
         command: "tool"
         working-directory: ${{ inputs.working-directory }}

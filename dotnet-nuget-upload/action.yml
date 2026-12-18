@@ -99,7 +99,7 @@ runs:
 
     - name: "📁 Normalize package path"
       id: normalize-package-path
-      uses: laerdal/github_actions/normalize-path@main
+      uses: $/normalize-path
       with:
         path: ${{ inputs.package-path }}
 
@@ -221,7 +221,7 @@ runs:
 
     - name: "🔄 Execute NuGet package upload"
       id: run-dotnet
-      uses: "laerdal/github_actions/dotnet@main"
+      uses: "$/dotnet"
       with:
         command: "nuget"
         arguments: ${{ steps.build-args.outputs.arguments }}
